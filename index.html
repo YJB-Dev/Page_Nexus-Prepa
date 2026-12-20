@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+ <html lang="fr">
+    <head>
+        <title>Nexus-prépa</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <header class="entete">
+            <div class="logo">NP</div>
+            <h1>Nexus-Prépa</h1>
+            <p class="slogan">Prépare ton concours avec confiance.</p>
+    </header>
+    <main>
+    <body>
+        <section class="presentation">
+          <h2>Tu es chez Nexus-Prépa ? Alors tu es au bon endroit !</h2>
+          <p>Nexus-Prépa t'accompagne dans la préparation de tes concours et examens officiels. Il est aussi possible de postuler pour intégrer Nexus-Prépa entant qu'enseignant. Inscris-toi pour accéder à nos ressources et évoluer !</p>
+        </section>
+        <form id="formulaire">
+            <div>
+                <label>Nom :</label>
+            <input type="text" placeholder="Nom">
+            </div></br>
+            <div>
+                <label>Prénom :</label>
+            <input type="text" placeholder="Prénom">
+            </div>
+            <div>
+          <label><p>Vous êtes :</p></label>
+            <input type="radio" name="type" value="eleve">Elève
+            <input type="radio" name="type" value="enseignant">Enseignant
+            </div>
+          <div>
+          <label><p>Sexe (optionnel) :</p></label>
+            <input type="radio" name="sexe" value="homme">Homme
+            <input type="radio" name="sexe" value="femme">Femme
+          </div>
+          <div>
+          <label><p>Ville :</p></label>
+          <select name="ville">
+            <option value="">--Choisir--</option>
+            <option value="yaounde">Yaoundé</option>
+            <option value="douala">Douala</option>
+            <option value="bafoussam">Bafoussam</option>
+            <option value="autre">Autre</option>
+          </select>
+          </div>
+          <div>
+          <label><p>Date de naissance :</p></label>
+            <input type="date" name="naissance">
+          </div>
+          <div>
+            <label><p>Niveau d'études :</p></label>
+          <select>
+            <option value="">--Choisir--</option>
+            <option value="3e">3e</option>
+            <option value="tle">Tle</option>
+            <option value="bac">Bac</option>
+            <option value="licence">Licence</option>
+          </select>
+          </div>
+          <div>
+          <label><p>Concours ou examen visé :</p></label>
+            <input type="text" name="concours" placeholder="Ex: Bac, ENSPY, ENAM...">
+          </div>
+            <div>
+            <button type="submit">S'inscrire</button>
+            <button type="reset">Réinitialiser</button>
+            </div>
+            <p id="message-erreur"class="erreur"></p>
+            <p id="message-succes"class="succes"></p>
+        </form>
+      <footer class="pied">
+        <p>© 2026 Nexus-Prépa — Contacte-nous sur <a href="http://wa.me/237691136836">WhatsApp</a>
+        </p>
+      </footer>  
+    </main>
+    <script src="script.js"></script>
+    </body>
+ </html> 
